@@ -2,4 +2,6 @@ platform :ios, '15.1'
 
 target 'JitsiSDKTest' do
     pod 'JitsiMeetSDK', :podspec => 'https://raw.githubusercontent.com/jitsi/jitsi-meet-ios-sdk-releases/13.4.0/JitsiMeetSDK.podspec'
+    pod 'JitsiWebRTC', '155.0.1'
+    pod 'Giphy', '2.2.16'
 end

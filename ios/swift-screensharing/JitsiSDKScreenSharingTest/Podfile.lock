@@ -19,7 +19,9 @@ PODS:
     - libwebp/sharpyuv
 
 DEPENDENCIES:
+  - Giphy (= 2.2.16)
   - JitsiMeetSDK (from `https://raw.githubusercontent.com/jitsi/jitsi-meet-ios-sdk-releases/13.4.0/JitsiMeetSDK.podspec`)
+  - JitsiWebRTC (= 155.0.1)
 
 SPEC REPOS:
   trunk:
@@ -37,6 +39,6 @@ SPEC CHECKSUMS:
   JitsiWebRTC: a8ac2b2b54c523fb156016de4ab86b6666dc99d9
   libwebp: af5937a13536ef73f3784d69cc342b98961acf33
 
-PODFILE CHECKSUM: dc8f762159064d000e666de1b6506fdc7ccfc362
+PODFILE CHECKSUM: e4a0995a3b038dd225dd11d56793879e65c551f9
 
 COCOAPODS: 1.16.2
