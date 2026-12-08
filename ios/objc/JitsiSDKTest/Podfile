@@ -1,5 +1,5 @@
 platform :ios, '15.1'
 
 target 'JitsiSDKTest' do
-    pod 'JitsiMeetSDK', '13.3.4'
+    pod 'JitsiMeetSDK', :podspec => 'https://raw.githubusercontent.com/jitsi/jitsi-meet-ios-sdk-releases/13.4.0/JitsiMeetSDK.podspec'
 end
