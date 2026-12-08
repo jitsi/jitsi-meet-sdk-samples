@@ -31,6 +31,8 @@ target 'Runner' do
   use_frameworks!
   use_modular_headers!
 
+  pod 'JitsiMeetSDK', :podspec => 'https://raw.githubusercontent.com/jitsi/jitsi-meet-ios-sdk-releases/13.4.0/JitsiMeetSDK.podspec'
+
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
   target 'RunnerTests' do
     inherit! :search_paths

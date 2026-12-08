@@ -79,10 +79,10 @@ packages:
     dependency: "direct main"
     description:
       name: jitsi_meet_flutter_sdk
-      sha256: f3f52a8a191d7bcd027eafd112d97a336d41991e035146e3cf38525d41da54c7
+      sha256: fd8b5220034a5ffc9998907321647eafbc0b447a02fcb077b8d1e126883acd3e
       url: "https://pub.dev"
     source: hosted
-    version: "13.3.4"
+    version: "13.4.0"
   leak_tracker:
     dependency: transitive
     description:
