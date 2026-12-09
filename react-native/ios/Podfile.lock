@@ -44,7 +44,7 @@ PODS:
   - hermes-engine (250829098.0.10):
     - hermes-engine/Pre-built (= 250829098.0.10)
   - hermes-engine/Pre-built (250829098.0.10)
-  - jitsi-meet-rnsdk (13.4.1):
+  - jitsi-meet-rnsdk (13.4.2):
     - ObjectiveDropboxOfficial (= 6.2.3)
     - React-Core
     - react-native-webrtc
@@ -2722,7 +2722,7 @@ SPEC CHECKSUMS:
   GTMAppAuth: 4a3fbbb34098b327feaa51cfbf98b0b12f6892e7
   GTMSessionFetcher: 5aea5ba6bd522a239e236100971f10cb71b96ab6
   hermes-engine: bf5a0109546915a7c66adc3c808034aacc8c1964
-  jitsi-meet-rnsdk: 6917b817f9c0b14ed8b08ef7dd65fbf51cccb094
+  jitsi-meet-rnsdk: 262d4be35549f5f2fe039c439f5829b229587e0a
   JitsiWebRTC: a8ac2b2b54c523fb156016de4ab86b6666dc99d9
   libwebp: 02b23773aedb6ff1fd38cec7a77b81414c6842a8
   ObjectiveDropboxOfficial: fe206ce8c0bc49976c249d472db7fdbc53ebbd53
