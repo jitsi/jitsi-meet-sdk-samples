@@ -11,8 +11,8 @@ as follows:
 ## iOS
 
 * [ios/objc](ios/objc): iOS examples, written in Objective-C
+* [ios/objc-incoming-call](ios/objc-incoming-call): iOS example, written in Objective-C and showing how an incoming call can be reported with CallKit
 * [ios/swift](ios/swift): iOS example, written in Swift
-* [ios/swift-pip](ios/swift-pip): iOS example, written in Swift and showing how Picture-in-Picture can be implemented
 * [ios/swift-screensharing](ios/swift-screensharing): iOS example, written in Swift and showing how Screen Sharing can be implemented
 * [ios/swiftui](ios/swiftui): iOS example using SwiftUI
 
