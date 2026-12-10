@@ -25,6 +25,7 @@ DerivedData
 *.dSYM.zip
 *.xcuserstate
 project.xcworkspace
+/ios/**/xcshareddata/xcschemes/
 
 # Android/IntelliJ
 #
