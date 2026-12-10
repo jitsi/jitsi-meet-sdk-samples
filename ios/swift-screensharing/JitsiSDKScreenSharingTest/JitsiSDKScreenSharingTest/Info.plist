@@ -67,7 +67,7 @@
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Allow microphone access so that others can hear you during the meeting</string>
 	<key>RTCScreenSharingExtension</key>
-	<string>com.jitsi.example-screensharing.broadcast.extension</string>
+	<string>com.8x8.JitsiSDKTest.broadcast</string>
 	<key>RTCAppGroupIdentifier</key>
 	<string>group.com.jitsi.example-screensharing.appgroup</string>
 	<key>UIBackgroundModes</key>
