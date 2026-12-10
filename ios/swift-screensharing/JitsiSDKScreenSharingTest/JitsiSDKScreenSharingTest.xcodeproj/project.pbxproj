@@ -3,10 +3,12 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 51;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		166F4055EE378950C4C3C125 /* JitsiMeetSDK in Frameworks */ = {isa = PBXBuildFile; productRef = CC383745E2FFD60BCA5681E3 /* JitsiMeetSDK */; };
+		27247151876097EC4BFE5AA2 /* GiphyUISDK in Frameworks */ = {isa = PBXBuildFile; productRef = AFD5CC94140227847E37C7E7 /* GiphyUISDK */; };
 		4E39F1B1283395E6007746BA /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E39F1B0283395E6007746BA /* ViewController.swift */; };
 		4E3CBC55266A1E4300EF2E8C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3CBC54266A1E4300EF2E8C /* AppDelegate.swift */; };
 		4E3CBC57266A1E4300EF2E8C /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3CBC56266A1E4300EF2E8C /* SceneDelegate.swift */; };
@@ -21,8 +23,6 @@
 		4E3CBCBA266A229B00EF2E8C /* SocketConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3CBCB6266A229B00EF2E8C /* SocketConnection.swift */; };
 		4E3CBCBB266A229B00EF2E8C /* DarwinNotificationCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3CBCB7266A229B00EF2E8C /* DarwinNotificationCenter.swift */; };
 		4E3CBCC0266A25E600EF2E8C /* JitsiMeetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3CBCBE266A25E600EF2E8C /* JitsiMeetViewController.swift */; };
-		6D29BAE1DC8B2B4B44A0EEB3 /* Pods_JitsiSDKScreenSharingTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 09CAFF4595F9039A48EEB0E6 /* Pods_JitsiSDKScreenSharingTest.framework */; };
-		CEEF033974D7F9040E2FD5F1 /* Pods_Broadcast_Extension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BFA99CE42A304635AE7582A3 /* Pods_Broadcast_Extension.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -50,7 +50,6 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		09CAFF4595F9039A48EEB0E6 /* Pods_JitsiSDKScreenSharingTest.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JitsiSDKScreenSharingTest.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		4E39F1B0283395E6007746BA /* ViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		4E3CBC51266A1E4300EF2E8C /* JitsiSDKScreenSharingTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JitsiSDKScreenSharingTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4E3CBC54266A1E4300EF2E8C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -70,11 +69,6 @@
 		4E3CBCB7266A229B00EF2E8C /* DarwinNotificationCenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DarwinNotificationCenter.swift; sourceTree = "<group>"; };
 		4E3CBCBD266A235500EF2E8C /* Jitsi Screen Sharing.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Jitsi Screen Sharing.entitlements"; sourceTree = "<group>"; };
 		4E3CBCBE266A25E600EF2E8C /* JitsiMeetViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = JitsiMeetViewController.swift; sourceTree = "<group>"; };
-		5A146386218E76D296B830A6 /* Pods-JitsiSDKScreenSharingTest.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JitsiSDKScreenSharingTest.release.xcconfig"; path = "Target Support Files/Pods-JitsiSDKScreenSharingTest/Pods-JitsiSDKScreenSharingTest.release.xcconfig"; sourceTree = "<group>"; };
-		62D5F558E9FD6E23FA872C1C /* Pods-JitsiSDKScreenSharingTest.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JitsiSDKScreenSharingTest.debug.xcconfig"; path = "Target Support Files/Pods-JitsiSDKScreenSharingTest/Pods-JitsiSDKScreenSharingTest.debug.xcconfig"; sourceTree = "<group>"; };
-		883F8060A1583DF4E17C9EC5 /* Pods-Broadcast Extension.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Broadcast Extension.release.xcconfig"; path = "Target Support Files/Pods-Broadcast Extension/Pods-Broadcast Extension.release.xcconfig"; sourceTree = "<group>"; };
-		BCEBCE66F5FC1CC606BCA24C /* Pods-Broadcast Extension.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Broadcast Extension.debug.xcconfig"; path = "Target Support Files/Pods-Broadcast Extension/Pods-Broadcast Extension.debug.xcconfig"; sourceTree = "<group>"; };
-		BFA99CE42A304635AE7582A3 /* Pods_Broadcast_Extension.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Broadcast_Extension.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -82,7 +76,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6D29BAE1DC8B2B4B44A0EEB3 /* Pods_JitsiSDKScreenSharingTest.framework in Frameworks */,
+				166F4055EE378950C4C3C125 /* JitsiMeetSDK in Frameworks */,
+				27247151876097EC4BFE5AA2 /* GiphyUISDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -91,24 +86,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				4E3CBCA1266A224500EF2E8C /* ReplayKit.framework in Frameworks */,
-				CEEF033974D7F9040E2FD5F1 /* Pods_Broadcast_Extension.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0E32A6CD45022786864DF613 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				BCEBCE66F5FC1CC606BCA24C /* Pods-Broadcast Extension.debug.xcconfig */,
-				883F8060A1583DF4E17C9EC5 /* Pods-Broadcast Extension.release.xcconfig */,
-				62D5F558E9FD6E23FA872C1C /* Pods-JitsiSDKScreenSharingTest.debug.xcconfig */,
-				5A146386218E76D296B830A6 /* Pods-JitsiSDKScreenSharingTest.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		4E3CBC48266A1E4300EF2E8C = {
 			isa = PBXGroup;
 			children = (
@@ -116,7 +99,6 @@
 				4E3CBCA2266A224500EF2E8C /* Broadcast Extension */,
 				4E3CBC6D266A1EB000EF2E8C /* Frameworks */,
 				4E3CBC52266A1E4300EF2E8C /* Products */,
-				0E32A6CD45022786864DF613 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -149,8 +131,6 @@
 			isa = PBXGroup;
 			children = (
 				4E3CBC6E266A1EB000EF2E8C /* ReplayKit.framework */,
-				BFA99CE42A304635AE7582A3 /* Pods_Broadcast_Extension.framework */,
-				09CAFF4595F9039A48EEB0E6 /* Pods_JitsiSDKScreenSharingTest.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -176,12 +156,10 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4E3CBC65266A1E4400EF2E8C /* Build configuration list for PBXNativeTarget "JitsiSDKScreenSharingTest" */;
 			buildPhases = (
-				6ED16C77FDC2F3A182FA7375 /* [CP] Check Pods Manifest.lock */,
 				4E3CBC4D266A1E4300EF2E8C /* Sources */,
 				4E3CBC4E266A1E4300EF2E8C /* Frameworks */,
 				4E3CBC4F266A1E4300EF2E8C /* Resources */,
 				4E3CBC7A266A1EB000EF2E8C /* Embed App Extensions */,
-				2F21BEC170655AD2B23B773B /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -189,6 +167,10 @@
 				4E3CBCA7266A224500EF2E8C /* PBXTargetDependency */,
 			);
 			name = JitsiSDKScreenSharingTest;
+			packageProductDependencies = (
+				CC383745E2FFD60BCA5681E3 /* JitsiMeetSDK */,
+				AFD5CC94140227847E37C7E7 /* GiphyUISDK */,
+			);
 			productName = JitsiSDKScreenSharingTest;
 			productReference = 4E3CBC51266A1E4300EF2E8C /* JitsiSDKScreenSharingTest.app */;
 			productType = "com.apple.product-type.application";
@@ -197,7 +179,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4E3CBCA9266A224500EF2E8C /* Build configuration list for PBXNativeTarget "Broadcast Extension" */;
 			buildPhases = (
-				20C7F1C2EC419E1897A40FFF /* [CP] Check Pods Manifest.lock */,
 				4E3CBC9C266A224500EF2E8C /* Sources */,
 				4E3CBC9D266A224500EF2E8C /* Frameworks */,
 				4E3CBC9E266A224500EF2E8C /* Resources */,
@@ -229,7 +210,7 @@
 				};
 			};
 			buildConfigurationList = 4E3CBC4C266A1E4300EF2E8C /* Build configuration list for PBXProject "JitsiSDKScreenSharingTest" */;
-			compatibilityVersion = "Xcode 9.3";
+			compatibilityVersion = "Xcode 12.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -237,6 +218,10 @@
 				Base,
 			);
 			mainGroup = 4E3CBC48266A1E4300EF2E8C;
+			packageReferences = (
+				B0DA34490A1960C04330C6CA /* XCRemoteSwiftPackageReference "jitsi-meet-ios-sdk-releases" */,
+				AA9E094BCFB3FE8D94BC2654 /* XCRemoteSwiftPackageReference "giphy-ios-sdk" */,
+			);
 			productRefGroup = 4E3CBC52266A1E4300EF2E8C /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -266,70 +251,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		20C7F1C2EC419E1897A40FFF /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Broadcast Extension-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		2F21BEC170655AD2B23B773B /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-JitsiSDKScreenSharingTest/Pods-JitsiSDKScreenSharingTest-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-JitsiSDKScreenSharingTest/Pods-JitsiSDKScreenSharingTest-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JitsiSDKScreenSharingTest/Pods-JitsiSDKScreenSharingTest-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		6ED16C77FDC2F3A182FA7375 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-JitsiSDKScreenSharingTest-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		4E3CBC4D266A1E4300EF2E8C /* Sources */ = {
@@ -436,7 +357,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -491,7 +412,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -503,7 +424,6 @@
 		};
 		4E3CBC66266A1E4400EF2E8C /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 62D5F558E9FD6E23FA872C1C /* Pods-JitsiSDKScreenSharingTest.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(inherited)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -513,7 +433,7 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = JitsiSDKScreenSharingTest/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -527,7 +447,6 @@
 		};
 		4E3CBC67266A1E4400EF2E8C /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5A146386218E76D296B830A6 /* Pods-JitsiSDKScreenSharingTest.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = "$(inherited)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -537,7 +456,7 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = JitsiSDKScreenSharingTest/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -551,14 +470,13 @@
 		};
 		4E3CBCAA266A224500EF2E8C /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = BCEBCE66F5FC1CC606BCA24C /* Pods-Broadcast Extension.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = "Broadcast Extension/Jitsi Screen Sharing.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = YES;
 				INFOPLIST_FILE = "Broadcast Extension/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -574,14 +492,13 @@
 		};
 		4E3CBCAB266A224500EF2E8C /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 883F8060A1583DF4E17C9EC5 /* Pods-Broadcast Extension.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = "Broadcast Extension/Jitsi Screen Sharing.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_BITCODE = YES;
 				INFOPLIST_FILE = "Broadcast Extension/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -626,6 +543,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA9E094BCFB3FE8D94BC2654 /* XCRemoteSwiftPackageReference "giphy-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Giphy/giphy-ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 2.2.16;
+			};
+		};
+		B0DA34490A1960C04330C6CA /* XCRemoteSwiftPackageReference "jitsi-meet-ios-sdk-releases" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/jitsi/jitsi-meet-ios-sdk-releases.git";
+			requirement = {
+				kind = exactVersion;
+				version = 13.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AFD5CC94140227847E37C7E7 /* GiphyUISDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA9E094BCFB3FE8D94BC2654 /* XCRemoteSwiftPackageReference "giphy-ios-sdk" */;
+			productName = GiphyUISDK;
+		};
+		CC383745E2FFD60BCA5681E3 /* JitsiMeetSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B0DA34490A1960C04330C6CA /* XCRemoteSwiftPackageReference "jitsi-meet-ios-sdk-releases" */;
+			productName = JitsiMeetSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4E3CBC49266A1E4300EF2E8C /* Project object */;
 }
