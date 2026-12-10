@@ -3,23 +3,20 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 52;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		34016D528F84E5F0EB81FCA3 /* libPods-App.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C7CAB85CF388261F7CF9B376 /* libPods-App.a */; };
 		C6F99C3B204DE6BE0001F710 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6F99C3A204DE6BE0001F710 /* AppDelegate.swift */; };
 		C6F99C3D204DE6BE0001F710 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6F99C3C204DE6BE0001F710 /* ViewController.swift */; };
 		C6F99C40204DE6BE0001F710 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C6F99C3E204DE6BE0001F710 /* Main.storyboard */; };
 		C6F99C42204DE6BE0001F710 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C6F99C41204DE6BE0001F710 /* Assets.xcassets */; };
 		C6F99C45204DE6BE0001F710 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C6F99C43204DE6BE0001F710 /* LaunchScreen.storyboard */; };
-		C83B718C25CAA94F007CDA24 /* JitsiMeetSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C83B718B25CAA94F007CDA24 /* JitsiMeetSDK.xcframework */; };
-		E3DF523F2466BA36003BDAB0 /* WebRTC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E3DF523E2466BA35003BDAB0 /* WebRTC.framework */; };
+		D78984C8BDD80D7F1E82D5D7 /* JitsiMeetSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 19BFF668DC231AEDD14D57BF /* JitsiMeetSDK */; };
+		F5320B9668667FB7E2147C38 /* GiphyUISDK in Frameworks */ = {isa = PBXBuildFile; productRef = 9B5C68A385A16B1E5E138F21 /* GiphyUISDK */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		1E3FC7DA737A56D272CD9202 /* Pods-App.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.release.xcconfig"; path = "Target Support Files/Pods-App/Pods-App.release.xcconfig"; sourceTree = "<group>"; };
-		C6A34247204DF18000E062DD /* WebRTC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebRTC.framework; path = "../../node_modules/react-native-webrtc/ios/WebRTC.framework"; sourceTree = "<group>"; };
 		C6F99C37204DE6BE0001F710 /* example-app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "example-app.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		C6F99C3A204DE6BE0001F710 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		C6F99C3C204DE6BE0001F710 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -27,10 +24,6 @@
 		C6F99C41204DE6BE0001F710 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C6F99C44204DE6BE0001F710 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		C6F99C46204DE6BE0001F710 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		C7CAB85CF388261F7CF9B376 /* libPods-App.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-App.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C83B718B25CAA94F007CDA24 /* JitsiMeetSDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = JitsiMeetSDK.xcframework; path = Pods/JitsiMeetSDK/Frameworks/JitsiMeetSDK.xcframework; sourceTree = "<group>"; };
-		DDF649B5474DA2345D65C2B6 /* Pods-App.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-App.debug.xcconfig"; path = "Target Support Files/Pods-App/Pods-App.debug.xcconfig"; sourceTree = "<group>"; };
-		E3DF523E2466BA35003BDAB0 /* WebRTC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebRTC.framework; path = Pods/JitsiMeetSDK/Frameworks/WebRTC.framework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -38,31 +31,19 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E3DF523F2466BA36003BDAB0 /* WebRTC.framework in Frameworks */,
-				34016D528F84E5F0EB81FCA3 /* libPods-App.a in Frameworks */,
-				C83B718C25CAA94F007CDA24 /* JitsiMeetSDK.xcframework in Frameworks */,
+				D78984C8BDD80D7F1E82D5D7 /* JitsiMeetSDK in Frameworks */,
+				F5320B9668667FB7E2147C38 /* GiphyUISDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		4AE24FC668E484B22902B8E0 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				DDF649B5474DA2345D65C2B6 /* Pods-App.debug.xcconfig */,
-				1E3FC7DA737A56D272CD9202 /* Pods-App.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		C6F99C2E204DE6BE0001F710 = {
 			isa = PBXGroup;
 			children = (
-				C6F99C4D204DE79F0001F710 /* Frameworks */,
 				C6F99C38204DE6BE0001F710 /* Products */,
 				C6F99C4C204DE7230001F710 /* src */,
-				4AE24FC668E484B22902B8E0 /* Pods */,
 			);
 			sourceTree = "<group>";
 		};
@@ -87,17 +68,6 @@
 			path = src;
 			sourceTree = "<group>";
 		};
-		C6F99C4D204DE79F0001F710 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				C83B718B25CAA94F007CDA24 /* JitsiMeetSDK.xcframework */,
-				E3DF523E2466BA35003BDAB0 /* WebRTC.framework */,
-				C6A34247204DF18000E062DD /* WebRTC.framework */,
-				C7CAB85CF388261F7CF9B376 /* libPods-App.a */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -105,17 +75,19 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = C6F99C49204DE6BE0001F710 /* Build configuration list for PBXNativeTarget "App" */;
 			buildPhases = (
-				1725421B8EDAF798BE63035E /* [CP] Check Pods Manifest.lock */,
 				C6F99C33204DE6BE0001F710 /* Sources */,
 				C6F99C34204DE6BE0001F710 /* Frameworks */,
 				C6F99C35204DE6BE0001F710 /* Resources */,
-				EC609BB63D90F0F00895382B /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = App;
+			packageProductDependencies = (
+				19BFF668DC231AEDD14D57BF /* JitsiMeetSDK */,
+				9B5C68A385A16B1E5E138F21 /* GiphyUISDK */,
+			);
 			productName = "example-pip-app";
 			productReference = C6F99C37204DE6BE0001F710 /* example-app.app */;
 			productType = "com.apple.product-type.application";
@@ -142,7 +114,7 @@
 				};
 			};
 			buildConfigurationList = C6F99C32204DE6BE0001F710 /* Build configuration list for PBXProject "JitsiSDKTest" */;
-			compatibilityVersion = "Xcode 8.0";
+			compatibilityVersion = "Xcode 12.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -150,6 +122,10 @@
 				Base,
 			);
 			mainGroup = C6F99C2E204DE6BE0001F710;
+			packageReferences = (
+				7C6483F8633A813C2E4D63A4 /* XCRemoteSwiftPackageReference "jitsi-meet-ios-sdk-releases" */,
+				A6681C1ECDEDA9AD42B71E16 /* XCRemoteSwiftPackageReference "giphy-ios-sdk" */,
+			);
 			productRefGroup = C6F99C38204DE6BE0001F710 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -171,55 +147,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		1725421B8EDAF798BE63035E /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-App-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		EC609BB63D90F0F00895382B /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-App/Pods-App-frameworks.sh",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/Giphy/GiphyUISDK.framework/GiphyUISDK",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/JitsiMeetSDK/JitsiMeetSDK.framework/JitsiMeetSDK",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/JitsiMeetSDK/hermesvm.framework/hermesvm",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/JitsiWebRTC/WebRTC.framework/WebRTC",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/GiphyUISDK.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/JitsiMeetSDK.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/hermesvm.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/WebRTC.framework",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-App/Pods-App-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		C6F99C33204DE6BE0001F710 /* Sources */ = {
@@ -303,7 +230,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -356,7 +283,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -367,16 +294,11 @@
 		};
 		C6F99C4A204DE6BE0001F710 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = DDF649B5474DA2345D65C2B6 /* Pods-App.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/Pods/JitsiMeetSDK/Frameworks",
-				);
 				INFOPLIST_FILE = src/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -391,16 +313,11 @@
 		};
 		C6F99C4B204DE6BE0001F710 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1E3FC7DA737A56D272CD9202 /* Pods-App.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/Pods/JitsiMeetSDK/Frameworks",
-				);
 				INFOPLIST_FILE = src/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -435,6 +352,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7C6483F8633A813C2E4D63A4 /* XCRemoteSwiftPackageReference "jitsi-meet-ios-sdk-releases" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/jitsi/jitsi-meet-ios-sdk-releases.git";
+			requirement = {
+				kind = exactVersion;
+				version = 13.4.0;
+			};
+		};
+		A6681C1ECDEDA9AD42B71E16 /* XCRemoteSwiftPackageReference "giphy-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Giphy/giphy-ios-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 2.2.16;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		19BFF668DC231AEDD14D57BF /* JitsiMeetSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7C6483F8633A813C2E4D63A4 /* XCRemoteSwiftPackageReference "jitsi-meet-ios-sdk-releases" */;
+			productName = JitsiMeetSDK;
+		};
+		9B5C68A385A16B1E5E138F21 /* GiphyUISDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A6681C1ECDEDA9AD42B71E16 /* XCRemoteSwiftPackageReference "giphy-ios-sdk" */;
+			productName = GiphyUISDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = C6F99C2F204DE6BE0001F710 /* Project object */;
 }
