@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		238FD6EF327AF4FC125CCCAE /* GiphyUISDK in Frameworks */ = {isa = PBXBuildFile; productRef = C3F74632A00ED3ED8F0FF318 /* GiphyUISDK */; };
 		50366BF4FE09E4E375C3782C /* JitsiMeetSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 4533C777C0B19BB37E6F9D8C /* JitsiMeetSDK */; };
 		DE0B06AB2254E6760042E09E /* ConferenceViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DE0B06AA2254E6760042E09E /* ConferenceViewController.m */; };
 		DE6EE8BD2254E0620087FD5E /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DE6EE8BC2254E0620087FD5E /* AppDelegate.m */; };
@@ -39,7 +38,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				50366BF4FE09E4E375C3782C /* JitsiMeetSDK in Frameworks */,
-				238FD6EF327AF4FC125CCCAE /* GiphyUISDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -98,7 +96,6 @@
 			name = JitsiSDKTest;
 			packageProductDependencies = (
 				4533C777C0B19BB37E6F9D8C /* JitsiMeetSDK */,
-				C3F74632A00ED3ED8F0FF318 /* GiphyUISDK */,
 			);
 			productName = JitsiSDKTest;
 			productReference = DE6EE8B82254E0620087FD5E /* JitsiSDKTest.app */;
@@ -134,7 +131,6 @@
 			mainGroup = DE6EE8AF2254E0620087FD5E;
 			packageReferences = (
 				79E9F19AADB8CA50073E61D7 /* XCRemoteSwiftPackageReference "jitsi-meet-ios-sdk-releases" */,
-				384153CDFCB50A84E49F9477 /* XCRemoteSwiftPackageReference "giphy-ios-sdk" */,
 			);
 			productRefGroup = DE6EE8B92254E0620087FD5E /* Products */;
 			projectDirPath = "";
@@ -366,20 +362,12 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		384153CDFCB50A84E49F9477 /* XCRemoteSwiftPackageReference "giphy-ios-sdk" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Giphy/giphy-ios-sdk";
-			requirement = {
-				kind = exactVersion;
-				version = 2.2.16;
-			};
-		};
 		79E9F19AADB8CA50073E61D7 /* XCRemoteSwiftPackageReference "jitsi-meet-ios-sdk-releases" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/jitsi/jitsi-meet-ios-sdk-releases.git";
 			requirement = {
 				kind = exactVersion;
-				version = 13.4.0;
+				version = 13.4.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -389,11 +377,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 79E9F19AADB8CA50073E61D7 /* XCRemoteSwiftPackageReference "jitsi-meet-ios-sdk-releases" */;
 			productName = JitsiMeetSDK;
-		};
-		C3F74632A00ED3ED8F0FF318 /* GiphyUISDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 384153CDFCB50A84E49F9477 /* XCRemoteSwiftPackageReference "giphy-ios-sdk" */;
-			productName = GiphyUISDK;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
