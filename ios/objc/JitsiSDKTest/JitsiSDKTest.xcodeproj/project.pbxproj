@@ -367,7 +367,7 @@
 			repositoryURL = "https://github.com/jitsi/jitsi-meet-ios-sdk-releases.git";
 			requirement = {
 				kind = exactVersion;
-				version = 13.4.1;
+				version = 13.4.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
